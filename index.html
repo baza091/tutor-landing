@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Английский с репетитором — демо-лендинг</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F8F7;--surface:#fff;--ink:#12241F;--muted:#55675F;--line:#D5E0DB;--accent:#0F766E;--accent-ink:#fff;--hi:#F4B942;
+--sans:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1815;--surface:#15231F;--ink:#E7F0EC;--muted:#97AAA2;--line:#24362F;--accent:#3CC4B6;--accent-ink:#0E1815}}
+:root[data-theme="dark"]{--bg:#0E1815;--surface:#15231F;--ink:#E7F0EC;--muted:#97AAA2;--line:#24362F;--accent:#3CC4B6;--accent-ink:#0E1815}
+html{color-scheme:light dark;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+.demo{background:var(--hi);color:#12241F;text-align:center;font-size:14px;padding:6px 12px}
+.hero{padding:72px 0 56px}
+h1{font-size:clamp(36px,7vw,68px);line-height:1.05;margin:0 0 20px;letter-spacing:-.02em;font-weight:800;max-width:14em}
+.lead{font-size:19px;color:var(--muted);max-width:32em;margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:14px 24px;font:500 17px var(--sans);text-decoration:none;cursor:pointer}
+.facts{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:36px;color:var(--muted);font-size:15px}
+.facts b{color:var(--ink)}
+section{padding:52px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,34px);margin:0 0 24px}
+.list div{display:grid;grid-template-columns:220px 1fr;gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.list b{font-size:18px}.list span{color:var(--muted)}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.plan.top{border:2px solid var(--accent)}
+.plan h3{margin:0 0 4px}.plan .p{font-size:28px;font-weight:800;margin:6px 0}.plan p{margin:0;color:var(--muted);font-size:15px}
+blockquote{margin:0;font-size:22px;max-width:30em}
+cite{display:block;margin-top:10px;color:var(--muted);font-size:15px;font-style:normal}
+form{display:grid;gap:14px;max-width:460px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select{font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+.hint{color:var(--muted);font-size:14px;margin:0}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:760px){.list div,.prices{grid-template-columns:1fr}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-проект: учебный пример лендинга, вымышленный репетитор</div>
+<div class="wrap">
+  <main>
+    <div class="hero">
+      <h1>Разговорный английский за 3 месяца</h1>
+      <p class="lead">Индивидуальные занятия онлайн. Говорите с первого урока, а не заучиваете правила.</p>
+      <a class="btn" href="#form">Записаться на пробный урок</a>
+      <div class="facts"><span><b>30 минут</b> бесплатный пробный урок</span><span><b>Онлайн</b> в Zoom или Google Meet</span><span><b>С нуля</b> и до уровня B2</span></div>
+    </div>
+
+    <section>
+      <h2>Что на занятиях</h2>
+      <div class="list">
+        <div><b>Диагностика уровня</b><span>На первом уроке определяем ваш уровень и ставим цель: работа, переезд, путешествия.</span></div>
+        <div><b>Живая речь</b><span>Две трети урока вы говорите. Разбираем реальные диалоги, а не только упражнения.</span></div>
+        <div><b>Домашка на 15 минут</b><span>Короткие задания и словарь в приложении, чтобы слова закреплялись.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Стоимость</h2>
+      <div class="prices">
+        <div class="plan"><h3>Пробный урок</h3><div class="p">0 ₽</div><p>30 минут, определяем уровень и цель.</p></div>
+        <div class="plan top"><h3>4 урока в месяц</h3><div class="p">6 000 ₽</div><p>Один урок в неделю по 60 минут.</p></div>
+        <div class="plan"><h3>8 уроков в месяц</h3><div class="p">11 000 ₽</div><p>Два урока в неделю, быстрый прогресс.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Отзыв</h2>
+      <blockquote>«Через два месяца впервые поговорил с коллегой из Германии без переводчика.»<cite>Пример отзыва для демо, замените настоящим</cite></blockquote>
+    </section>
+
+    <section id="form">
+      <h2>Записаться на пробный урок</h2>
+      <form id="f">
+        <label>Ваше имя<input name="n" required autocomplete="given-name"></label>
+        <label>Ваша цель
+          <select name="g"><option>Для работы</option><option>Для переезда или поездок</option><option>Для себя</option><option>Для экзамена</option></select>
+        </label>
+        <label>Удобное время<input name="t" placeholder="Например, вечер после 19:00"></label>
+        <button class="btn" type="submit">Отправить заявку в Telegram</button>
+        <p class="hint">Откроется Telegram с готовым сообщением. Останется нажать «Отправить».</p>
+      </form>
+    </section>
+  </main>
+  <footer>Демо-страница. Сделал Акбар.</footer>
+</div>
+<script>
+var TG="FSOC00001"; // замените на Telegram репетитора
+document.getElementById("f").addEventListener("submit",function(e){
+  e.preventDefault();
+  var d=new FormData(e.target);
+  var m="Здравствуйте! Хочу записаться на пробный урок.\nИмя: "+d.get("n")+"\nЦель: "+d.get("g")+"\nУдобное время: "+(d.get("t")||"не указано");
+  window.open("https://t.me/"+TG+"?text="+encodeURIComponent(m),"_blank","noopener");
+});
+</script>
+</body>
+</html>
